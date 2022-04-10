@@ -1,4 +1,20 @@
 # Workflow
 
-## Start generator 
-![](https://sassine.dev/assets/images/StartWorkflow.PNG)
+ 1. **Core Parser and Converter** *[view workflow](Definitions#start-generator)*
+ 1. **Create Entity Source** *[view workflow](Definitions#create-entity-source)*
+ 1. **Create DTO Source** *[view workflow](Definitions#create-dto-source)*
+ 1. **Create Repository Source** *[view workflow](Definitions#create-repository-source)*
+
+
+### Start generator 
+![](https://sassine.dev/assets/images/StartWorkflow.jpg)
+
+### Create Entity Source
+![](https://sassine.dev/assets/images/CreateEntityWorkflow.jpg)
+
+### Create DTO Source
+![](https://sassine.dev/assets/images/CreateDTOWorkflow.jpg)
+
+### Create Repository Source
+![](https://sassine.dev/assets/images/CreateRepositoryWorkflow.jpg)
+
