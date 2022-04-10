@@ -4,6 +4,6 @@
 
 Contents: 
 
-- Getting Started - A basic introduction and guide to using SQLSchema2Java via Maven
+- [[Getting Started]] - A basic introduction and guide to using SQLSchema2Java via Maven
 
-- Reference
+- [[Definitions]] 
