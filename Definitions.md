@@ -5,7 +5,7 @@
  1. **Create DTO Source** *[view workflow](Definitions#create-dto-source)*
  1. **Create Repository Source** *[view workflow](Definitions#create-repository-source)*
 
-or view [Download SQLSchema2JavaWorkflow.pdf ](https://sassine.dev/assets/file/SQLSchema2JavaWorkflow.pdf)
+or view [Download SQLSchema2JavaWorkflow.pdf ](https://sassine.dev/assets/files/SQLSchema2JavaWorkflow.pdf)
 
 
 ### Start generator 
