@@ -7,4 +7,4 @@ Please make sure to update tests as appropriate.
 
 ## License
 
-[MIT ](https://github.com/Sassine/sqlschema2java/blob/main/LICENSE)
+[![GitHub license](https://img.shields.io/github/license/Sassine/sqlschema2java.svg)](https://github.com/Sassine/sqlschema2java/blob/master/LICENSE)
