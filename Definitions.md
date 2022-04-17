@@ -7,6 +7,9 @@
 
 or view [Download SQLSchema2JavaWorkflow.pdf ](https://sassine.dev/assets/files/SQLSchema2JavaWorkflow.pdf)
 
+### 
+![Logo SQL2JAVA  and website adress sassine.dev/sqlschema2java](https://sassine.dev/assets/images/funil.png?a=1)
+
 
 ### Start generator 
 ![](https://sassine.dev/assets/images/StartWorkflow.jpg)
