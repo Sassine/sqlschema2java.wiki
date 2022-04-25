@@ -18,7 +18,7 @@ edit your `pom.xml` to include the following in the <build> section:
                 <executions>
                     <execution>
                         <goals>
-                            <goal>sqlschema2java</goal>
+                            <goal>generate</goal>
                         </goals>
                     </execution>
                 </executions>
