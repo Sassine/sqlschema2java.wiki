@@ -69,19 +69,22 @@ To use the sqlschema2java generator in your code:
 
 ```java
 // package ...; 
+import static dev.sassine.api.structure.Sqlschema2Java.generate;
+import static java.nio.file.Paths.get;
 
 import java.io.FileNotFoundException;
-import dev.sassine.api.structure.Sqlschema2Java;
+
+import dev.sassine.api.structure.model.java.EnvironmentModel;
 
 public class Main {
 
 	public static void main(final String[] args) throws FileNotFoundException {
-		Sqlschema2Java.generate(EnvironmentModel.builder()
+		generate(EnvironmentModel.builder()
 				.packageName("dev.sassine.api.structure.generated")
-				.sourceDirectory(Paths.get("src","test","resources","default.sql").toFile().getAbsolutePath())
+				.sourceDirectory(get("src","test","resources","default.sql").toFile().getAbsolutePath())
 				.build());
 	}
- 
+
 }
 
  
